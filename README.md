@@ -15,7 +15,7 @@
 
 ## Introducing Today's Project!
 
-In this project, I will demonstrate mu skills in using a modern web framework like FAST api to build a Retrieval Augumented Generation (RAG) I'm doing this project to learn how to build my very own AI model using python, chromadb ollama and Fast api to build a RAG API
+In this project, I will demonstrate my skills in using a modern web framework like FAST api to build a Retrieval Augumented Generation (RAG) I'm doing this project to learn how to build my very own AI model using python, chromadb ollama and Fast api to build a RAG API
 
 ### Key services and concepts
 
