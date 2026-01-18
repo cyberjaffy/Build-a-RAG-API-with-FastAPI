@@ -5,7 +5,6 @@
 **Project Link:** [View Project](http://learn.nextwork.org/projects/ai-devops-api)
 
 **Author:** Abubakar Jafaru  
-**Email:** abubakarjafaru9090@gmail.com
 
 ---
 
